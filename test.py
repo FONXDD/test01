@@ -1,2 +1,6 @@
 print("have a good day")
-print("hallo 1")
+print("tanakron 1")
+print("tanakron 2")
+print("tanakron 3")
+print("tanakron 4")
+print("tanakron 5")
